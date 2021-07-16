@@ -24,7 +24,7 @@ To add Tuna-Bytes to your Maven project, follow these steps:
 ----
 ```xml
 <dependency>
-    <groupId>com.github.ReflxctionDev.tuna-bytes</groupId>
+    <groupId>com.github.ReflxctionDev.Tuna-Bytes</groupId>
     <artifactId>{artifact}</artifactId>
     <version>1.0.0</version>
     <scope>compile</scope>
