@@ -1,4 +1,7 @@
-Injecting is a powerful feature that is intended to solve the drawbacks of [overwriting](Overwrite) methods. 
+- See also: [Overwrite](Overwrite)
+- See also: [Mirroring](Mirroring)
+
+Injecting is a powerful feature that is intended to solve the drawbacks of [overwriting](Overwrite) methods.
 
 Sometimes, overwriting a method is an overkill, when we would like to only add a small line of code, or add an additional constraint to the method, without having to overwrite everything. 
 
@@ -72,3 +75,5 @@ I think I heard something
 ```
 
 **Important note**: Injected code will be directly translated into the targeted method, and not wrapped into an external method invocation. For example, any `return` in the injected code will translate into an actual `return` in the target method.
+
+**Another note**: When injecting, it is quite possible that you may need to reference to the class fields or other methods. In that case, take a look at [mirroring](Mirroring).
