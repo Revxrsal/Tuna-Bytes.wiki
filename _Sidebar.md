@@ -3,6 +3,6 @@
 - [Getting started](Getting-started) 
 ### How to use
 - [Overwrite a method](Overwrite)
-- [Injecting into a method](Injection)
+- [Injecting into a method](Injecting)
 - [Mirroring](Mirroring)
 - [Accessors](Accessors)
