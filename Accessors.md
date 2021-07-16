@@ -4,7 +4,7 @@ Let's say we have this `Point` class
 ```java
 public class Point {  
   
-  private final int x, y; // <-- fields are private
+  private final int x, y; // <-- fields are private and final
   
   public Point(int x, int y) {  
     this.x = x;  
