@@ -32,7 +32,7 @@ public interface PointAccessor {
     
     @Accessor int getY();
     
-    @Accessor void callSecretMethod(); // we can also define the method name in @Accessor("name")
+    @Accessor void callSecretMethod(); // we can also define the method name in @Accessor("secretMethod")
     
 }
 ```
