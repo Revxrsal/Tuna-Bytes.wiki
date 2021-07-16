@@ -1,7 +1,7 @@
-To add tuna-bytes to your Maven project, follow these steps:
+To add Tuna-Bytes to your Maven project, follow these steps:
 1. Add **jitpack.io** to your repositories
 2. Add the correct artifact of the library to your dependencies
-3. Add tuna-bytes as an annotation processor
+3. Add Tuna-Bytes as an annotation processor
 4. Apply relocations to make sure no conflicts occur with other users of Tuna-Bytes
 
 
