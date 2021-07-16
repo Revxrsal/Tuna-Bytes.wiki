@@ -29,8 +29,8 @@ repositories {
 ----
 ```gradle
 dependencies {
-    implementation 'com.github.ReflxctionDev.tuna-bytes:{artifact}:1.0.0'
-    annotationProcessor 'com.github.ReflxctionDev.tuna-bytes:{artifact}:1.0.0'
+    implementation 'com.github.ReflxctionDev.Tuna-Bytes:{artifact}:1.0.0'
+    annotationProcessor 'com.github.ReflxctionDev.Tuna-Bytes:{artifact}:1.0.0'
 }
 ```
 ----
