@@ -1,4 +1,3 @@
-# Maven setup
 To add tuna-bytes to your Maven project, follow these steps:
 1. Add **jitpack.io** to your repositories
 2. Add the correct artifact of the library to your dependencies
